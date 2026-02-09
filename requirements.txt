@@ -1,0 +1,19 @@
+# Unified Pipeline Requirements
+
+# Core dependencies
+pandas>=2.1.4
+python-dotenv>=1.0.0
+
+# Firebase
+firebase-admin>=6.4.0
+
+# Database connections
+pymysql>=1.1.0
+snowflake-connector-python>=3.0.0
+
+# SSH tunneling
+paramiko>=3.3.1
+sshtunnel>=0.4.2
+
+# Fuzzy matching
+rapidfuzz>=3.5.2
